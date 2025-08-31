@@ -1,0 +1,15 @@
+// Status: 200, time: 225ms, size: 182 B
+### Update Patient request
+PUT http://localhost:4000/patients/223e4567-e89b-12d3-a456-426614174014 HTTP/1.1
+content-type: application/json
+date: Sun, 31 Aug 2025 10:13:11 GMT
+transfer-encoding: chunked
+
+{
+  "id": "223e4567-e89b-12d3-a456-426614174014",
+  "name": "Isabella Walker updated",
+  "email": "isabella.walker@example.com",
+  "address": "789 Willow St, Springfield",
+  "dateOfBirth": "1987-10-17"
+}
+>> /Users/raiyyan/Desktop/spring-boot/patient-management/.idea/httpClient/08-31/Update Patient request/2025-08-31T154311.json

@@ -1,0 +1,5 @@
+// Size: 0 B
+### Delete patient request
+DELETE http://localhots:4000/patients/223e4567-e89b-12d3-a456-426614174014 HTTP/1.1
+Content-Length: 0
+

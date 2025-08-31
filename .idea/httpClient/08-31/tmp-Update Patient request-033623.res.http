@@ -1,0 +1,12 @@
+// Status: 400, time: 119ms, size: 42 B
+### Update Patient request
+PUT http://localhost:4000/patients/223e4567-e89b-12d3-a456-426614174014 HTTP/1.1
+connection: close
+content-type: application/json
+date: Sun, 31 Aug 2025 10:06:23 GMT
+transfer-encoding: chunked
+
+{
+  "message": "Email address already exists"
+}
+>> /Users/raiyyan/Desktop/spring-boot/patient-management/.idea/httpClient/08-31/Update Patient request/2025-08-31T153623.json
