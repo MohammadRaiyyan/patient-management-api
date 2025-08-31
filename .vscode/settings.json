@@ -1,0 +1,19 @@
+{
+  "java.compile.nullAnalysis.mode": "automatic",
+  "java.cleanup.actions": [
+    "renameFileToType",
+    "addFinalModifier",
+    "organizeImports",
+    "redundantComparisonStatement",
+    "redundantIfCondition",
+    "invertEquals",
+    "lambdaExpression"
+  ],
+  "java.codeGeneration.generateComments": true,
+  "java.completion.guessMethodArguments": "auto",
+  "java.completion.importOrder": ["#", "java", "javax", "org", "com", ""],
+  "java.configuration.detectJdksAtStart": true,
+  "java.dependency.autoRefresh": true,
+  "java.saveActions.cleanup": true,
+  "java.saveActions.organizeImports": true,
+}
